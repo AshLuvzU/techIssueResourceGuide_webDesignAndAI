@@ -45,6 +45,10 @@ img {
   margin-bottom: 12px;
 }
 
+figcaption {
+  text-align: center;
+  color: rgb(3, 65, 11);
+}
 .row figure {
   background: rgba(156, 204, 223, 0.517);
   padding: 10px;

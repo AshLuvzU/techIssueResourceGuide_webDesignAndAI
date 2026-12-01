@@ -2,25 +2,25 @@
   "AI": [
     {
       "file": "ai.png",
-      "caption": "ai",
-      "alt": ""
+      "caption": "ChatGPT interface in the FireFox browser.",
+      "alt": "ChatGPT interface in the FireFox browser."
     }
   ],
   "Web Design": [
     {
       "file": "css.png",
-      "caption": "css",
-      "alt": ""
+      "caption": "CSS from this project in VSCodium.",
+      "alt": "CSS from this project in VSCodium."
     },
     {
       "file": "javascript.png",
-      "caption": "javascript",
-      "alt": ""
+      "caption": "JS from this project in VSCodium.",
+      "alt": "JS from this project in VSCodium."
     },
     {
       "file": "md.png",
-      "caption": "md",
-      "alt": ""
+      "caption": "Markdown from this project in VSCodium.",
+      "alt": "Markdown from this project in VSCodium."
     }
   ]
 }

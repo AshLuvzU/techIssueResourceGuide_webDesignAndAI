@@ -1,0 +1,100 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="X-UA-Compatible"
+          content="ie=edge">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/is-land.js"></script>
+
+    <link rel="stylesheet" href="https://unpkg.com/globeletjs@0.1.6/dist/globelet.css">
+
+    <title>Gallery (automatic)</title>
+</head>
+
+<body>
+
+<nav class="main-nav">
+  <a href="./">Home</a>
+  <a href="guide.html">Guide</a>
+  <a href="gallery-auto.html">Gallery</a>
+  <a href="globe.html">Globe</a>
+</nav>
+
+
+<main>
+    
+
+<div class="imgGallery">
+
+<h1>Resource Gallery</h1>
+
+<is-land on:visible>
+  <div id="gallery" v-scope="{ active: 'All' }">
+    <div class="filters">
+      <button @click="active = 'All'" :class="{ on: active === 'All' }" :aria-pressed="active === 'All'">All</button>
+      
+      <button @click="active = 'AI'" :class="{ on: active === 'AI' }" :aria-pressed="active === 'AI'">AI</button>
+      
+      <button @click="active = 'Web Design'" :class="{ on: active === 'Web Design' }" :aria-pressed="active === 'Web Design'">Web Design</button>
+      
+    </div>
+    <p aria-live="polite">Showing: <span v-text="active"></span></p>
+    
+    <section class="topic" v-show="active === 'All' || active === 'AI'">
+      <h3>AI</h3>
+      <div class="row">
+        
+        <figure>
+          <img src="img/AI/ai.png" alt="ai">
+          <figcaption>ai</figcaption>
+        </figure>
+        
+      </div>
+    </section>
+    
+    <section class="topic" v-show="active === 'All' || active === 'Web Design'">
+      <h3>Web Design</h3>
+      <div class="row">
+        
+        <figure>
+          <img src="img/Web Design/css.png" alt="css">
+          <figcaption>css</figcaption>
+        </figure>
+        
+        <figure>
+          <img src="img/Web Design/javascript.png" alt="javascript">
+          <figcaption>javascript</figcaption>
+        </figure>
+        
+        <figure>
+          <img src="img/Web Design/md.png" alt="md">
+          <figcaption>md</figcaption>
+        </figure>
+        
+      </div>
+    </section>
+    
+  </div>
+
+  <template data-island>
+    <script type="module">
+      import { createApp } from './js/petite-vue.js'
+      createApp().mount('#gallery')
+    </script>
+  </template>
+</is-land>
+</div>
+</main>
+
+</body>
+
+</html>

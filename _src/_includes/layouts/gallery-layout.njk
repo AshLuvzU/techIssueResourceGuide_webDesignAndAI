@@ -1,0 +1,41 @@
+---
+layout: base.njk
+---
+{{ content | safe }}
+
+<div class="imgGallery">
+
+<h1>Resource Gallery</h1>
+
+<is-land on:visible>
+  <div id="gallery" v-scope="{ active: 'All' }">
+    <div class="filters">
+      <button @click="active = 'All'" :class="{ on: active === 'All' }" :aria-pressed="active === 'All'">All</button>
+      {% for topic, images in gallery %}
+      <button @click="active = '{{ topic }}'" :class="{ on: active === '{{ topic }}' }" :aria-pressed="active === '{{ topic }}'">{{ topic }}</button>
+      {% endfor %}
+    </div>
+    <p aria-live="polite">Showing: <span v-text="active"></span></p>
+    {% for topic, images in gallery %}
+    <section class="topic" v-show="active === 'All' || active === '{{ topic }}'">
+      <h3>{{ topic }}</h3>
+      <div class="row">
+        {% for image in images %}
+        <figure>
+          <img src="img/{{ topic }}/{{ image.file }}" alt="{{ image.alt or image.caption }}">
+          <figcaption>{{ image.caption }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  </div>
+
+  <template data-island>
+    <script type="module">
+      import { createApp } from './js/petite-vue.js'
+      createApp().mount('#gallery')
+    </script>
+  </template>
+</is-land>
+</div>

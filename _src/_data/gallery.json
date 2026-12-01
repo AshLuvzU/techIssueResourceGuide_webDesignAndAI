@@ -1,0 +1,26 @@
+{
+  "AI": [
+    {
+      "file": "ai.png",
+      "caption": "ai",
+      "alt": ""
+    }
+  ],
+  "Web Design": [
+    {
+      "file": "css.png",
+      "caption": "css",
+      "alt": ""
+    },
+    {
+      "file": "javascript.png",
+      "caption": "javascript",
+      "alt": ""
+    },
+    {
+      "file": "md.png",
+      "caption": "md",
+      "alt": ""
+    }
+  ]
+}

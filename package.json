@@ -7,7 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "eleventy --serve",
     "build": "eleventy",
-    "deploy": "gh-pages -d _site"
+    "deploy": "gh-pages -d _site",
+    "imgs": "node update-imgs.js"
   },
   "repository": {
     "type": "git",

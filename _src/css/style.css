@@ -36,7 +36,7 @@ body {
   text-decoration: underline;
 }
 
-.gallery-image {
+img {
   width: 500px;
   height: 200px;
   object-fit: cover;
@@ -45,7 +45,7 @@ body {
   margin-bottom: 12px;
 }
 
-.gallery-item {
+.row figure {
   background: rgba(156, 204, 223, 0.517);
   padding: 10px;
   border: 3px solid #ccebff;
@@ -59,19 +59,19 @@ body {
   align-items: center; 
 } 
 
-.gallery-item h3 {
+.topic h3 {
   text-align: center; 
   font-size: 30px; 
   color: rgb(3, 65, 11);  
 }
 
-.gallery-item p {
+.topic p {
   text-align: center; 
   font-size: 20px; 
   color: rgb(3, 65, 11);  
 }  
 
-.gallery-filters button {
+.filters button {
   font-size: 20px;
   background: rgb(156, 204, 223); 
   border-radius: 20px; 

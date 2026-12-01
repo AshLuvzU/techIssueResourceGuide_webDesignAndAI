@@ -46,11 +46,58 @@ body {
 }
 
 .gallery-item {
-  padding: 20px;
+  background: rgba(156, 204, 223, 0.517);
+  padding: 10px;
   border: 3px solid #ccebff;
   border-radius: 10px;
-  margin: 10px;
+  margin-left: 200px; 
+  margin-right: 200px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  display: grid; 
+  justify-content: center; 
+  align-items: center; 
 } 
+
+.gallery-item h3 {
+  text-align: center; 
+  font-size: 30px; 
+  color: rgb(3, 65, 11);  
+}
+
+.gallery-item p {
+  text-align: center; 
+  font-size: 20px; 
+  color: rgb(3, 65, 11);  
+}  
+
+.gallery-filters button {
+  font-size: 20px;
+  background: rgb(156, 204, 223); 
+  border-radius: 20px; 
+  border-color: #ccebff; 
+  color:rgb(3, 65, 11);
+  height: 50px;
+  width: 400px; 
+}
+
+.imgGallery {
+  background: #e8ff8164;
+  border: ridge 5px;
+  border-radius: 20px; 
+  border-color: rgba(22, 5, 58, 0.505); 
+  box-shadow: 0 10px 20px 0 rgba(42, 31, 9, 0.425); 
+  display: grid; 
+  justify-content: center; 
+  align-items: center; 
+  margin-bottom: 20px;
+}
+
+.imgGallery h1 {
+  text-align: center; 
+  font-size: 3rem; 
+  color: rgb(3, 65, 11);  
+}
 
 .guide {
     max-width: 1100px;
@@ -221,7 +268,7 @@ body {
   font-size: 20px;
   background: rgb(156, 204, 223); 
   border-radius: 20px; 
-  border-color: rgb(22, 22, 80); 
+  border-color: #ccebff; 
   color:rgb(3, 65, 11);
   height: 50px;
   width: 400px;  

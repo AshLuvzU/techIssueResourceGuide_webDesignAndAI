@@ -1,0 +1,44 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="X-UA-Compatible"
+          content="ie=edge">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/is-land.js"></script>
+
+    <link rel="stylesheet" href="https://unpkg.com/globeletjs@0.1.6/dist/globelet.css">
+
+    <title>Three.js Scene</title>
+</head>
+
+<body>
+
+<nav class="main-nav">
+  <a href="./">Home</a>
+  <a href="about/">About</a>
+  <a href="resources/">Resources</a>
+</nav>
+
+<main>
+    <h1>My Three.js Scene</h1>
+<p>Here is my interactive Three.js project.</p>
+<is-land on:visible>
+    <template data-island>
+        <div id="scene-container"></div>
+        <script type="module" src="js/threeScene.js"></script>
+    </template>
+</is-land>
+</main>
+
+</body>
+
+</html>

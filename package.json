@@ -23,6 +23,12 @@
   "homepage": "https://github.com/AshLuvzU/techIssueResourceGuide_webDesignAndAI#readme",
   "dependencies": {
     "@11ty/eleventy": "^3.1.8",
-    "ghpages": "^0.0.10"
+    "@11ty/is-land": "^5.3.0",
+    "ghpages": "^0.0.10",
+    "petite-vue": "^0.4.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }

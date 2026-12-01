@@ -106,7 +106,6 @@ layout: base.njk
     image: './img/ai.png'
   }
 ],
-          ],
           get filteredItems() {
             if (this.filter === 'all') {
               return this.items

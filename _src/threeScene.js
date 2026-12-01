@@ -35,6 +35,10 @@ if (!container) {
         style: styleURL,
         center: [-100, 38.5],
         altitude: 6280,
+
+        // Limit the map's internal rendering dimensions
+        width: 2048,
+        height: 1024,
       });
 
       console.log("Globelet initialized", globeAPI);

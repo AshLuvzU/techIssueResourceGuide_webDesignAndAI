@@ -3,7 +3,7 @@ title: Resource Gallery
 layout: base.njk
 permalink: gallery.html
 ---
-
+<div class="imgGallery">
 <h1>Resource Gallery</h1>
 
 <is-land on:visible>
@@ -15,12 +15,12 @@ permalink: gallery.html
     </div>
     <div class="gallery-items">
   <div v-for="item in filteredItems" class="gallery-item">
+    <h3 v-text="item.title"></h3>
     <img
       :src="item.image"
       :alt="item.title"
       class="gallery-image"
     >
-    <h3 v-text="item.title"></h3>
     <p v-text="item.description"></p>
 
   </div>
@@ -36,10 +36,16 @@ permalink: gallery.html
           filter: 'all',
           items: [
   {
-    title: 'HTML and CSS',
+    title: 'CSS',
     description: 'CSS from this project in VSCodium.',
     category: 'web',
     image: './img/css.png'
+  },
+  {
+    title: 'Markdown',
+    description: 'Markdown from this project in VSCodium.', 
+    category: 'web',
+    image: './img/md.png'
   },
   {
     title: 'JavaScript',
@@ -68,3 +74,4 @@ permalink: gallery.html
     </script>
   </template>
 </is-land>
+</div>

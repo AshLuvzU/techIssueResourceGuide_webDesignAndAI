@@ -94,7 +94,6 @@ figcaption {
   display: grid; 
   justify-content: center; 
   align-items: center; 
-  margin-bottom: 20px;
 }
 
 .imgGallery h1 {
@@ -276,4 +275,10 @@ figcaption {
   color:rgb(3, 65, 11);
   height: 50px;
   width: 400px;  
+}
+
+footer {
+  text-align: center; 
+  color: rgb(5, 3, 65);
+  margin-top: 50px;
 }

@@ -18,3 +18,19 @@ permalink: globe.html
     <script type="module" src="js/threeScene.js"></script>
   </template>
 </is-land>
+
+<footer>
+<is-land on:visible>
+  <span id="footer-datetime"></span>
+  <template data-island>
+    <script type="module">
+      const el = document.getElementById("footer-datetime");
+      const now = new Date();
+      el.textContent = new Intl.DateTimeFormat(undefined, {
+        dateStyle: "medium", timeStyle: "short"
+      }).format(now);
+      el.setAttribute("datetime", now.toISOString());
+    </script>
+  </template>
+</is-land>
+</footer>

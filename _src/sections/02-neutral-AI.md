@@ -12,9 +12,9 @@ The promise of full-site generators is that anyone can build a website. Chu, Zha
 
 AI image generators are now a common way to look for ideas. The [AI'nspired](https://doi.org/10.30191/ETS.202610_29%284%29.RP08) study compares AI-generated images with images found on the web as sources of design inspiration. It's worth your time if you're deciding whether to start a project from a prompt or from a search.
 
-### What is AI doing to the look of a page?
+### What is AI doing to the look of a page and how can you use as a starting point?
 
-Ping Wang's paper, [The Influence of Artificial Intelligence on Visual Elements of Web Page Design under Machine Vision](https://pmc.ncbi.nlm.nih.gov/articles/PMC9173941/), looks at AI's role in the visual side of web pages. It's freely available and shows what AI's involvement looked like before the recent wave of chat-based tools.
+In a DEV article titled [Why AI Websites All Look the Same and How to Build Something Different](https://dev.to/gdg/why-ai-websites-all-look-the-same-and-how-to-build-something-different-1gan) written by Mfonobong Umondia, he goes into the specifics of why and how most AI made sites look the same, but also gives some tips on how you can still use AI but make it look more unique and not as cookiecutter. 
 
 ### A tip for reading these
 

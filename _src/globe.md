@@ -3,11 +3,11 @@ title: Interactive Globe
 layout: base.njk
 permalink: globe.html
 ---
-
+<div class="globe">
 <h1>Interactive Globe</h1>
 
 <p>Explore the interactive globe below.</p>
-
+</div>
 <is-land on:visible>
   <div
     id="globe"
